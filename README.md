@@ -45,6 +45,6 @@ FHIRDeptSite/
 
 ## 📄 License & Copyright
 
-&copy; 2025 FHIR Department. All rights reserved.
+&copy; 2026 FHIR Department. All rights reserved.
 
 FHIR® is a trademark of HL7 and is used with permission. This does not constitute an endorsement of our content or events by HL7.
