@@ -1,0 +1,15 @@
+# FHIR Department
+
+> The FHIR Department champions HL7® FHIR® as a strategic business asset. Our focus is the community, incentives, and long-term sustainability surrounding the standard, not just the specification itself.
+
+## White Paper
+
+- [FHIR Department White Paper (Markdown)](https://fhirdept.org/downloads/FHIR-Department-White-Paper-July-2026.md): The current state of HL7 FHIR and a vision for its future as a strategic business asset. Full text in Markdown, best for LLM and agent consumption.
+- [FHIR Department White Paper (PDF)](https://fhirdept.org/downloads/FHIR-Department-White-Paper-July-2026.pdf): The same white paper as a formatted PDF.
+- [White Paper page](https://fhirdept.org/whitepaper.html): Human-readable landing page with summary and downloads.
+
+## Site
+
+- [Home](https://fhirdept.org/): Overview of the FHIR Department and its mission.
+- [About Us](https://fhirdept.org/about.html): Who we are and what we stand for.
+- [Get Involved](https://fhirdept.org/contact.html): Join the community via LinkedIn or Slack.
