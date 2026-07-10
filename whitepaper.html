@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>White Paper | FHIR Department</title>
+    <link rel="canonical" href="https://fhirdept.org/whitepaper.html">
+    <meta name="description"
+        content="Read the FHIR Department white paper: the current state of HL7 FHIR and a vision for its future as a strategic business asset. Download the PDF or Markdown version.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="FHIR Department White Paper | The Future of FHIR">
+    <meta property="og:description" content="The current state of HL7 FHIR and a vision for its future as a strategic business asset. Download the full white paper in PDF or Markdown.">
+    <meta property="og:image" content="https://fhirdept.org/images/FHIRDeptLogo.jpg">
+    <meta property="og:image:width" content="1242">
+    <meta property="og:image:height" content="755">
+    <meta property="og:url" content="https://fhirdept.org/whitepaper.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="FHIR Department">
+
+    <!-- X (Twitter) Card — X still uses the twitter: prefix -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="FHIR Department White Paper | The Future of FHIR">
+    <meta name="twitter:description" content="The current state of HL7 FHIR and a vision for its future as a strategic business asset. Download the full white paper in PDF or Markdown.">
+    <meta name="twitter:image" content="https://fhirdept.org/images/FHIRDeptLogo.jpg">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="images/favicons/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicons/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/favicons/android-chrome-512x512.png">
+    <link rel="manifest" href="images/favicons/site.webmanifest">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Page-specific styles: white paper download layout -->
+    <style>
+        .wp-lead {
+            max-width: 760px;
+            margin: 0 auto var(--spacing-lg);
+        }
+
+        .wp-lead p {
+            font-size: 1.15rem;
+            line-height: 1.7;
+        }
+
+        .wp-card {
+            background: var(--bg-color);
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+            padding: var(--spacing-xl);
+            max-width: 820px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            gap: var(--spacing-xl);
+            align-items: center;
+        }
+
+        .wp-card-body h2 {
+            font-size: 1.75rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .wp-meta {
+            list-style: none;
+            margin-top: var(--spacing-md);
+            color: var(--text-color);
+        }
+
+        .wp-meta li {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .wp-meta i {
+            color: var(--secondary-color);
+            width: 18px;
+            text-align: center;
+        }
+
+        .wp-downloads {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-md);
+            min-width: 230px;
+        }
+
+        .wp-downloads .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            width: 100%;
+        }
+
+        .wp-downloads .btn i {
+            font-size: 1.1rem;
+        }
+
+        .wp-note {
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--secondary-color);
+            margin-top: var(--spacing-lg);
+        }
+
+        @media (max-width: 768px) {
+            .wp-card {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-lg);
+                padding: var(--spacing-lg);
+            }
+
+            .wp-downloads {
+                min-width: 0;
+            }
+        }
+    </style>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fhirdept.org/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "White Paper"
+            }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Report",
+        "name": "FHIR Department White Paper",
+        "datePublished": "2026-07",
+        "author": {
+            "@type": "Organization",
+            "name": "FHIR Department"
+        },
+        "about": "The current state of HL7 FHIR and a vision for its future as a strategic business asset.",
+        "url": "https://fhirdept.org/whitepaper.html",
+        "encoding": [
+            {
+                "@type": "MediaObject",
+                "contentUrl": "https://fhirdept.org/downloads/FHIR-Department-White-Paper-July-2026.md",
+                "encodingFormat": "text/markdown"
+            },
+            {
+                "@type": "MediaObject",
+                "contentUrl": "https://fhirdept.org/downloads/FHIR-Department-White-Paper-July-2026.pdf",
+                "encodingFormat": "application/pdf"
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="images/FHIRDeptLogo.jpg" alt="FHIR Department logo" style="height: 90px; width: auto;">
+                </a>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="whitepaper.html" class="active">White Paper</a></li>
+                    <li><a href="contact.html">Get Involved</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="padding: 100px 0 60px;">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Our White Paper</h1>
+                    <p>The current state of FHIR, and a vision for its future.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <div class="wp-lead">
+                    <p>Over the past decade, HL7&reg; FHIR&reg; has evolved from an ambitious specification into
+                        the de facto global standard for modern health data exchange &mdash; technically mature,
+                        embedded in regulation, and supported by a growing worldwide community. Yet the hurdles that
+                        remain are structural rather than technical: fragmentation, misaligned incentives, and the
+                        long-term sustainability of the community now matter as much as the specification itself. This
+                        white paper examines the current state of FHIR and lays out a vision for its future &mdash; one
+                        of intentional collaboration and shared stewardship that positions FHIR not just as a technical
+                        standard, but as a strategic business asset.</p>
+                </div>
+
+                <div class="wp-card">
+                    <div class="wp-card-body">
+                        <h2>FHIR Department White Paper</h2>
+                        <p>From Technical Standard to Strategic Business Asset</p>
+                        <ul class="wp-meta">
+                            <li><i class="fas fa-calendar-day"></i> Published July 2026</li>
+                            <li><i class="fas fa-users"></i> Authored by the FHIR Department community</li>
+                        </ul>
+                    </div>
+                    <div class="wp-downloads">
+                        <a href="downloads/FHIR-Department-White-Paper-July-2026.pdf" class="btn btn-primary"
+                            download aria-label="Download the white paper as a PDF">
+                            <i class="fas fa-file-pdf"></i> Download PDF
+                        </a>
+                        <a href="downloads/FHIR-Department-White-Paper-July-2026.md" class="btn btn-outline"
+                            download aria-label="Download the white paper as Markdown">
+                            <i class="fas fa-file-lines"></i> Download Markdown
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>The FHIR Department</h3>
+                    <p>Doing our part since 2024.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="whitepaper.html">White Paper</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><a href="mailto:hello@fhirdept.org" style="color: var(--white); text-decoration: none;"
+                            aria-label="Email us at hello@fhirdept.org"><i class="fas fa-envelope"></i>
+                            hello@fhirdept.org</a></p>
+                    <p><a href="tel:+14432809612" style="color: var(--white); text-decoration: none;"
+                            aria-label="Call us at 443-280-9612"><i class="fas fa-phone"></i> (443) 280-9612</a></p>
+                    <p><a href="https://www.linkedin.com/groups/14439457/" target="_blank"
+                            style="color: var(--white); text-decoration: none;" aria-label="Join our LinkedIn Group"><i
+                                class="fab fa-linkedin"></i>
+                            LinkedIn</a></p>
+                    <p><a href="https://fhirdepartment.slack.com" target="_blank"
+                            style="color: var(--white); text-decoration: none;" aria-label="Join our Slack Community"><i
+                                class="fab fa-slack"></i> Slack</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2025</span> FHIR Department. All rights reserved. <br>FHIR&reg; is a
+                    trademark of HL7 and is used with
+                    permission. This does not constitute an endorsement of our content or events by HL7. </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
